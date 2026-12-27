@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- R0: cores da marca violeta-azulada; o tema Compose manda no resto. -->
+    <style name="Theme.Praveska" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F6F2FA</item>
+        <item name="android:statusBarColor">#4B44A6</item>
+    </style>
+</resources>
