@@ -1,96 +1,156 @@
-# Praveska
+<div align="center">
 
-**Crie, personalize, imprima e corrija avaliações escolares — tudo no celular, sem conta e sem internet.**
+# 📝 Praveska
 
-O Praveska é um aplicativo Android completo para professores montarem provas com acabamento profissional, gerarem o PDF no estilo ENEM, imprimirem com cartão-resposta destacável e corrigirem a turma inteira escaneando os cartões com a câmera do próprio aparelho. Os dados ficam só no celular: não há conta, não há servidor e nenhuma informação sai do aparelho, exceto nos arquivos que o professor decide compartilhar.
+### Crie, personalize, imprima e corrija avaliações escolares — tudo no celular, sem conta e sem internet.
 
-## O ciclo completo
+[![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://www.android.com)
+[![Kotlin](https://img.shields.io/badge/Kotlin-2.2-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org)
+[![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/compose)
+[![Versão](https://img.shields.io/github/v/release/joaovbelo5/Praveska?style=for-the-badge&color=4B44A6&label=vers%C3%A3o)](https://github.com/joaovbelo5/Praveska/releases)
+[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-yellow?style=for-the-badge)](LICENSE)
+[![Offline](https://img.shields.io/badge/100%25-offline-2ea44f?style=for-the-badge)](#-privacidade-e-seguran%C3%A7a)
 
-1. **Criar** — monte a avaliação com questões de múltipla escolha, certo/errado, discursivas e proposta de redação completa, com textos de apoio, imagens e equações matemáticas.
-2. **Personalizar** — escolha um modelo pronto ou ajuste cada detalhe da prova impressa: capa, colunas, fontes, cores, cabeçalho, rodapé e muito mais, com pré-visualização paginada em tempo real.
-3. **Gerar e imprimir** — exporte o PDF do aluno, a versão do professor com gabarito e resoluções, e a pilha de cartões-resposta da turma, já identificados por nome ou matrícula.
-4. **Corrigir pela câmera** — aponte o celular para o cartão preenchido: o app lê as bolhas, identifica aluno e versão pelo QR code, calcula a nota e mostra a revisão para conferência, um cartão atrás do outro.
-5. **Acompanhar** — veja médias da turma, acerto por questão e alternativas mais marcadas, e exporte os resultados em planilha ou PDF.
+**[⬇️ Baixar o APK](https://github.com/joaovbelo5/Praveska/releases/latest)** · [✨ Recursos](#-recursos) · [🔄 Como funciona](#-como-funciona) · [🏗️ Arquitetura](#%EF%B8%8F-arquitetura) · [🛠️ Compilar](#%EF%B8%8F-como-compilar) · [📄 Licença](#-licen%C3%A7a)
 
-## Principais recursos
+</div>
 
-### Editor de avaliações
-- Quatro tipos de questão: **múltipla escolha** (2 a 8 alternativas, uma ou mais corretas), **certo/errado** por itens, **discursiva** com pauta configurável e **redação** completa (tema, textos motivadores, folha de rascunho e folha definitiva).
-- Texto rico com negrito, itálico, listas e citações; imagens da galeria com tamanho, alinhamento, legenda e fonte.
-- **Equações matemáticas** em dois modos que editam a mesma equação: LaTeX digitado com paleta de símbolos, ou editor visual de montar frações, raízes, matrizes, somatórios e integrais, com prévia ao vivo renderizada pelo KaTeX embutido, 100% offline.
-- **Versões embaralhadas A, B, C e D** geradas automaticamente, com gabarito próprio para cada versão.
-- Salvamento automático contínuo, duplicar, excluir com desfazer e reordenar questões arrastando.
+---
 
-### Prova impressa totalmente personalizável
-- Nove modelos prontos, incluindo **Expressiva**, **Expressiva econômica** (preto e branco puro, ideal para fotocópia), **ENEM clássica** e **Escolar acolhedora**, além de fonte ampliada e alto contraste para acessibilidade.
-- Motor de modelos em três camadas: modelo pronto, ajustes comuns e ajuste fino por elemento — página, margens, colunas, tipografia, capa, numeração, alternativas, cabeçalho e rodapé com variáveis, cores e marca d'água.
+O **Praveska** é um aplicativo Android completo para professores montarem provas com acabamento profissional, gerarem o PDF no estilo ENEM, imprimirem com cartão-resposta destacável e corrigirem a turma inteira escaneando os cartões com a câmera do próprio aparelho. Sem conta, sem servidor, sem telemetria: os dados vivem no celular e só saem dele nos arquivos que o professor decide compartilhar.
+
+## 🔄 Como funciona
+
+| Etapa | O que acontece |
+|:---:|---|
+| ✍️ **Criar** | Monte a avaliação com múltipla escolha, certo/errado, discursivas e proposta de redação, com textos de apoio, imagens e equações matemáticas. |
+| 🎨 **Personalizar** | Escolha um modelo pronto ou ajuste cada detalhe da prova impressa, com pré-visualização paginada em tempo real. |
+| 🖨️ **Imprimir** | Gere o PDF do aluno, a versão do professor com gabarito e a pilha de cartões-resposta identificados da turma. |
+| 📷 **Corrigir** | Aponte a câmera para o cartão preenchido: o app lê as bolhas, identifica aluno e versão pelo QR code e calcula a nota. |
+| 📊 **Acompanhar** | Médias da turma, acerto por questão e distratores mais marcados, com exportação em CSV, XLSX e PDF. |
+
+## ✨ Recursos
+
+### ✍️ Editor de avaliações
+- **Quatro tipos de questão**: múltipla escolha (2 a 8 alternativas, uma ou mais corretas), certo/errado por itens, discursiva com pauta configurável e redação completa (tema, textos motivadores, rascunho e folha definitiva).
+- **Texto rico** com negrito, itálico, listas e citações; imagens da galeria com tamanho, alinhamento, legenda e fonte.
+- **Equações matemáticas** em dois modos que editam a mesma equação: LaTeX digitado com paleta de símbolos, ou editor visual de montar frações, raízes, matrizes, somatórios e integrais — prévia ao vivo com KaTeX embutido, 100% offline.
+- **Versões embaralhadas A, B, C e D** geradas automaticamente, cada uma com gabarito próprio.
+- Salvamento automático contínuo, duplicar, excluir com desfazer e reordenar arrastando.
+
+### 🎨 Prova impressa totalmente personalizável
+- **Nove modelos prontos**: Expressiva, Expressiva econômica (preto e branco puro, ideal para fotocópia), ENEM clássica, Escolar acolhedora, fonte ampliada, alto contraste e mais.
+- **Motor de modelos em três camadas**: modelo pronto, ajustes comuns e ajuste fino por elemento — página, margens, colunas, tipografia, capa, numeração, alternativas, cabeçalho e rodapé com variáveis, cores e marca d'água.
 - Fontes embutidas de licença aberta (Liberation Serif, Liberation Sans e Atkinson Hyperlegible) e importação de fonte própria TTF/OTF.
-- Versão do professor com gabarito e resoluções, e pré-visualização fiel folha a folha antes de imprimir.
+- Versão do professor com gabarito e resoluções; pré-visualização fiel, folha a folha, antes de imprimir.
 
-### Cartão-resposta e correção pela câmera
-- Cartão gerado automaticamente a partir das questões e da versão da prova, em folha separada destacável ou na última página do caderno, um ou dois por folha A4.
-- Identificação por bolhas de matrícula ou cartão pré-impresso com nome e código do aluno; QR code identifica avaliação, versão e parte, sem carregar o gabarito.
-- Scanner nativo com prévia ao vivo, guia de enquadramento, detecção dos marcadores e captura automática; leitura tolerante a perspectiva, iluminação irregular e foto de tela.
-- Revisão obrigatória de cada cartão, com foto anotada, dúvidas destacadas e correção manual linha a linha. Correção em lote com contador, aviso de cartão repetido e resumo ao encerrar.
+### 📷 Cartão-resposta e correção pela câmera
+- Cartão gerado automaticamente a partir das questões e da versão, em folha separada destacável ou na última página do caderno, um ou dois por folha A4.
+- Identificação por bolhas de matrícula ou cartão pré-impresso com nome e código; QR code identifica avaliação, versão e parte — sem carregar o gabarito.
+- **Scanner nativo** com prévia ao vivo, guia de enquadramento, detecção dos marcadores e captura automática; leitura tolerante a perspectiva, iluminação irregular e foto de tela.
+- Revisão obrigatória de cada cartão, com foto anotada, dúvidas destacadas e correção manual linha a linha; correção em lote com contador e aviso de cartão repetido.
 - Notas automáticas com pesos por questão, pontuação proporcional em múltipla escolha com várias corretas e certo/errado fracionado por item; lançamento manual das discursivas e da redação.
 
-### Organização e relatórios
-- **Banco de questões** com busca, tags e filtros por disciplina, série, habilidade e dificuldade; insira questões em qualquer avaliação como cópia independente.
-- **Turmas e alunos** com importação de lista colada ou arquivo CSV, histórico de notas por aluno e médias por turma. Também funciona em modo avulso, sem cadastro.
-- Relatórios com média, mediana, distribuição de notas, percentual de acerto por questão e distratores mais marcados; exportação em **CSV, XLSX e PDF**.
+### 🗂️ Organização e relatórios
+- **Banco de questões** com busca, tags e filtros por disciplina, série, habilidade e dificuldade.
+- **Turmas e alunos** com importação de lista colada ou arquivo CSV, histórico de notas e médias; modo avulso sem cadastro também funciona.
+- Relatórios com média, mediana, distribuição de notas, acerto por questão e distratores; exportação em **CSV, XLSX e PDF**.
 
-### Compartilhamento e segurança dos dados
-- Exportar e importar avaliações (`.praveska`) e modelos (`.praveska-modelo`) por arquivo, com imagens e fontes embutidas — ideal para trocar provas com colegas.
-- **Backup e restauração completos** em arquivo único, com lembrete configurável dentro do app. Trocar de celular é restaurar o backup.
+### 💾 Compartilhamento e backup
+- Exportar e importar avaliações (`.praveska`) e modelos (`.praveska-modelo`) por arquivo, com imagens e fontes embutidas.
+- **Backup e restauração completos** em arquivo único, com lembrete configurável dentro do app.
 - Ajuda embutida pesquisável, primeiro uso guiado, tema claro/escuro e cor do app configurável.
 
-## Privacidade
+## 🔒 Privacidade e segurança
 
-O Praveska foi feito para funcionar sem rede: não pede conta, não tem servidor, não coleta telemetria e não envia dados para lugar nenhum. A única permissão sensível é a **câmera**, pedida apenas ao abrir o scanner do cartão-resposta; sem ela, todo o resto do aplicativo funciona normalmente. Avaliações, turmas, notas e configurações vivem no armazenamento do próprio aparelho e só saem dele nos arquivos que o usuário exporta ou compartilha.
+| | |
+|---|---|
+| 🌐 **Rede** | O app não faz requisições de rede: não há conta, servidor nem telemetria. |
+| 📷 **Permissões** | A única permissão sensível é a câmera, pedida apenas ao abrir o scanner. Sem ela, todo o resto funciona. |
+| 🗄️ **Dados** | Avaliações, turmas, notas e configurações ficam no armazenamento do aparelho. |
+| 📤 **Saída de dados** | Só nos arquivos que o usuário exporta ou compartilha explicitamente. |
 
-## Tecnologia
+## 🏗️ Arquitetura
 
-- **Kotlin + Jetpack Compose + Material 3**, com sistema de design próprio em Material 3 Expressive.
-- Android 8 ou superior (`minSdk 26`), pacote `br.praveska`.
-- Persistência em SQLite com entidades serializadas em JSON versionado — o mesmo formato da exportação por arquivo, o que torna backup, compartilhamento e migração simples e seguros.
-- Renderização da prova em HTML/CSS com **KaTeX** embutido nos assets, gerando prévia paginada e PDF no próprio aparelho.
-- Leitura do cartão-resposta por motor OMR próprio, com detecção de marcadores, correção de perspectiva e classificação de bolhas marcada, em branco, dupla ou duvidosa; QR code com ZXing.
-- Mais de 130 testes automatizados cobrindo embaralhamento, notas, geometria e leitura do cartão, backup, modelos e exportações.
-
-## Estrutura do projeto
+O Praveska é um app nativo de módulo único, organizado por responsabilidade:
 
 ```
 app/src/main/java/br/praveska/
-├── model/     Regras de negócio: questões, notas, modelos, banco, backup, ajuda
-├── html/      Geração do HTML da prova impressa
-├── eq/        Modelo e edição de equações
-├── scanner/   Geometria, leitura OMR e desenho do cartão-resposta
+├── model/     Regras de negócio puras e testáveis: questões, embaralhamento,
+│              notas, modelos de impressão, banco, backup, relatórios
+├── html/      Geração do HTML/CSS da prova impressa
+├── eq/        Modelo de equações e conversão para LaTeX
+├── scanner/   Geometria do cartão, motor OMR e desenho do cartão-resposta
 ├── data/      Persistência em SQLite
 └── ui/        Telas em Jetpack Compose e exportação de PDF
 app/src/main/assets/
 ├── katex/     KaTeX embutido (JS, CSS e fontes)
 └── fonts/     Liberation e Atkinson Hyperlegible embutidas
-app/src/test/  Testes automatizados
+app/src/test/  Testes automatizados (JVM)
 ```
 
-## Como compilar
+### 🧩 Decisões técnicas
 
-Abra o projeto no Android Studio e compile normalmente, ou use o Gradle pela linha de comando:
+- **Kotlin + Jetpack Compose + Material 3**, com sistema de design próprio em Material 3 Expressive: esquema de cor completo gerado de uma cor-semente, formas, tipografia e movimento consistentes em todas as telas.
+- **Persistência enxuta**: SQLite direto, sem ORM. Cada entidade (avaliação, modelo, questão do banco, turma, resultado) é uma linha com o JSON completo e versionado da entidade — o mesmo formato usado na exportação por arquivo e no backup, o que torna compartilhamento, restauração e migração simples e seguros. A leitura é tolerante: campos desconhecidos são preservados entre versões.
+- **Conteúdo como segmentos**: o enunciado de cada questão é uma lista de segmentos (texto, equação, imagem), serializável e com renderização idêntica na prévia e no PDF.
+- **Impressão via HTML/CSS**: a prova é gerada como documento HTML com KaTeX embutido e paginada em folhas; a pré-visualização e o PDF salvo usam exatamente a mesma renderização, e a impressão pelo diálogo do sistema é vetorial.
+- **Embaralhamento determinístico**: as versões A–D derivam de uma semente estável (avaliação + versão), então o gabarito de cada versão é sempre reproduzível e o cartão-resposta gerado corresponde à prova impressa.
+- **Motor OMR próprio**: detecção dos quatro marcadores do cartão, correção de perspectiva para um espaço de coordenadas normalizado, amostragem das bolhas em anel (imune à letra impressa dentro da bolha) e classificação em marcada, em branco, dupla ou duvidosa, com validação geométrica rigorosa contra falsos cartões. QR code com ZXing.
+- **Sem dependências pesadas**: XLSX gerado no aparelho com OOXML mínimo escrito à mão, ícones próprios em vetor, fontes e KaTeX embutidos nos assets. O APK fica em torno de 13 MB.
 
+### 🧪 Testes
+
+Mais de **130 testes automatizados** na JVM cobrem embaralhamento mantendo a alternativa correta, cálculo de notas com pesos e frações, geometria e capacidade do cartão-resposta, leitura OMR sintética (perspectiva, gradiente, ruído, dupla, branco, duvidosa, dois cartões por folha), ida e volta completa gerar cartão → preencher → ler → corrigir, backup e restauração, exportação e importação de arquivos, modelos de impressão e geração de relatórios.
+
+## 🛠️ Como compilar
+
+**Pré-requisitos**: Android Studio recente ou JDK 17+ com o Android SDK (API 35).
+
+```bash
+git clone https://github.com/joaovbelo5/Praveska.git
+cd Praveska
+./gradlew assembleDebug
 ```
-./gradlew assembleRelease
-```
 
-A assinatura de release lê as credenciais de um arquivo `signing.properties` local, que não faz parte do repositório. Sem ele, compile a variante de depuração com `./gradlew assembleDebug`.
+| Item | Valor |
+|---|---|
+| 📦 Pacote | `br.praveska` |
+| 📱 Android mínimo | 8.0 (API 26) |
+| 🎯 Android alvo | API 35 |
+| 🔢 Versão | 1.0.0 |
+| 🐘 Gradle | 8.7 |
+| 🤖 Android Gradle Plugin | 8.6.1 |
+| 💜 Kotlin | 2.2.10 |
 
-## Estado do projeto
+A assinatura de release lê as credenciais de um arquivo `signing.properties` local, que não faz parte do repositório. Para gerar um APK instalável sem ele, use a variante `assembleDebug`.
 
-Versão **1.0.0**. O aplicativo passou por fases de construção e redesign com testes em aparelho real: editor, pré-visualização, equações, imagens, geração de PDF e leitura do cartão em tela foram validados em uso. A validação física completa — imprimir o cartão em 100%, preencher com caneta e escanear — é o teste de campo recomendado antes do primeiro uso em prova valendo nota, como em qualquer sistema de correção por leitura óptica.
+## ⬇️ Instalação
 
-Limitações conhecidas: o PDF salvo ou compartilhado é gerado a partir das folhas da pré-visualização em alta resolução, então o texto não é selecionável no arquivo; imprimir pelo diálogo do sistema gera PDF vetorial. Tabelas no texto rico e recorte de imagem ainda não estão disponíveis.
+Baixe o `Praveska.apk` na [página de releases](https://github.com/joaovbelo5/Praveska/releases/latest) e abra o arquivo no celular. Como a instalação é fora da Play Store, o Android vai pedir a permissão de **fontes desconhecidas** na primeira vez. Requer Android 8.0 ou superior.
 
-## Licenças de terceiros
+> 💡 **Dica de campo**: antes da primeira prova valendo nota, faça o teste completo uma vez — imprima o cartão-resposta em 100% (sem "ajustar à página"), preencha com caneta e escaneie. É a validação recomendada para qualquer sistema de correção por leitura óptica.
 
-- **KaTeX** — licença MIT, em `app/src/main/assets/katex/LICENSE-MIT.txt`.
-- **Liberation Fonts** e **Atkinson Hyperlegible** — SIL Open Font License, licenças em `app/src/main/assets/fonts/`.
-- **ZXing** — Apache License 2.0.
+## ⚠️ Limitações conhecidas
+
+- O PDF salvo ou compartilhado é gerado a partir das folhas da pré-visualização em alta resolução, então o texto não é selecionável no arquivo; imprimir pelo diálogo do sistema gera PDF vetorial.
+- Tabelas no texto rico e recorte de imagem ainda não estão disponíveis.
+
+## 📚 Licenças de terceiros
+
+| Componente | Licença |
+|---|---|
+| [KaTeX](https://katex.org) | MIT — `app/src/main/assets/katex/LICENSE-MIT.txt` |
+| Liberation Fonts | SIL Open Font License — `app/src/main/assets/fonts/` |
+| Atkinson Hyperlegible | SIL Open Font License — `app/src/main/assets/fonts/` |
+| [ZXing](https://github.com/zxing/zxing) | Apache License 2.0 |
+
+## 📄 Licença
+
+Este projeto é distribuído sob a **licença MIT**. Veja o arquivo [LICENSE](LICENSE) para o texto completo.
+
+<div align="center">
+
+Feito para professores que querem a prova pronta, impressa e corrigida — sem sair do celular. 🍎
+
+</div>
